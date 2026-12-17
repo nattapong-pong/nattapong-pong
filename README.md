@@ -1,28 +1,24 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Hi%20there,%20I'm%20Pong!&fontSize=42&fontColor=ffffff&fontAlignY=36&animation=fadeIn" width="100%" />
-</p>
-
-<p align="center">
-  <img src="avatar.gif" width="70" alt="pixel avatar" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC371,50:FF8C69,100:4A6FA5&height=200&section=header&text=Hi%20there,%20I'm%20Pong!&fontSize=42&fontColor=ffffff&fontAlignY=36&animation=fadeIn" width="100%" />
 </p>
 
 <!-- Typing text -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C792EA&center=true&vCenter=true&width=520&lines=Digital+Science+%26+Technology+Student;Exploring+the+world+of+tech;I+love+challenges+and+games!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E8684A&center=true&vCenter=true&width=520&lines=Digital+Science+%26+Technology+Student;Exploring+the+world+of+tech;I+love+challenges+and+games!" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/KU-Sriracha-006664?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Chonburi-Thailand-C792EA?style=for-the-badge" />
-  <img src="https://komarev.com/ghpvc/?username=nattapong113&style=for-the-badge&color=blueviolet&label=Profile+Views" />
+  <img src="https://img.shields.io/badge/KU-Sriracha-4A6FA5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Chonburi-Thailand-FF8C69?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=nattapong113&style=for-the-badge&color=FFB347&label=Profile+Views" />
 </p>
 
 ---
 
-## 👩‍💻 About Me
+## 👨‍💻 About Me
 
 <table>
 <tr>
@@ -51,22 +47,22 @@
 
 <p align="center">
   <a href="https://github.com/nattapong113/inventor-io-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nattapong113&repo=inventor-io-app&theme=tokyonight&hide_border=true&border_radius=12" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nattapong113&repo=inventor-io-app&bg_color=FFF6EE&title_color=E8684A&icon_color=FF8C69&text_color=3D405B&hide_border=true&border_radius=12" />
   </a>
   <a href="https://github.com/nattapong113/nattapong-pythorn-code">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nattapong113&repo=nattapong-pythorn-code&theme=tokyonight&hide_border=true&border_radius=12" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nattapong113&repo=nattapong-pythorn-code&bg_color=FFF6EE&title_color=E8684A&icon_color=FF8C69&text_color=3D405B&hide_border=true&border_radius=12" />
   </a>
 </p>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nattapong113&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nattapong113&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nattapong113&show_icons=true&bg_color=FFF6EE&title_color=E8684A&icon_color=FF8C69&text_color=3D405B&hide_border=true&border_radius=12" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nattapong113&layout=compact&bg_color=FFF6EE&title_color=E8684A&icon_color=FF8C69&text_color=3D405B&hide_border=true&border_radius=12" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=nattapong113&theme=tokyonight&hide_border=true&border_radius=12" />
+  <img src="https://streak-stats.demolab.com?user=nattapong113&background=FFF6EE&border=FFF6EE&stroke=FFD3B6&ring=FF8C69&fire=E8684A&currStreakNum=E8684A&currStreakLabel=E8684A&sideNums=3D405B&sideLabels=4A6FA5&dates=8D8FA6&hide_border=true&border_radius=12" />
 </p>
 
 ## 💭 My Motto
@@ -81,5 +77,5 @@
 
 <!-- Footer banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC371,50:FF8C69,100:4A6FA5&height=120&section=footer" width="100%" />
 </p>
