@@ -37,7 +37,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,php,html,css,mysql&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,php,html,css,mysql,supabase&perline=9" />
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" />
